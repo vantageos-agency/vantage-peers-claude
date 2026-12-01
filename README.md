@@ -13,13 +13,20 @@ What it gives you:
   - `message-my-agent`: Send a message to my agent in VantagePeers.
   - `remember-a-decision`: Record a decision in VantagePeers so that it is not lost.
   - `recall-what-was-decided`: Find what was decided or recorded in VantagePeers on a subject.
+  - `missions`: Read and manage missions (multi-task initiatives).
+  - `mandates`: Read and handle mandates (spending or authority granted to an agent).
+  - `profiles`: Read an agent's profile, diary and briefing notes.
+  - `recurring-tasks`: List, create, pause, resume and delete recurring tasks.
+  - `fix-patterns`: Search known fixes for a problem, and record a new one.
+- Slash commands, one per capability, each running the matching skill: `/vantage-peers:memory`,
+  `:messaging`, `:tasks`, `:missions`, `:mandates`, `:profiles`, `:recurring-tasks`, `:fix-patterns`.
 
 ## ChatGPT
 
 The same skills and the same connector are packaged for ChatGPT beside the Claude files, in
 `plugins/vantage-peers/`: `plugin.json` and `mcp.json` (the Agent Plugins format that
-[OpenAI documents](https://developers.openai.com/plugins/build/plugins)). The five skills live
-once, in `plugins/vantage-peers/skills/`; both manifests read that folder.
+[OpenAI documents](https://developers.openai.com/plugins/build/plugins)). The skills and slash commands live
+once, in `plugins/vantage-peers/skills/` and `plugins/vantage-peers/commands/`; both manifests read those folders.
 
 Connect it in ChatGPT, following OpenAI's
 [connection steps](https://developers.openai.com/plugins/deploy/connect-chatgpt):
