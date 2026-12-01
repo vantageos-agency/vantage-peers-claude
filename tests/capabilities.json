@@ -1,0 +1,13 @@
+{
+  "source": "https://www.vantagepeers.com/docs/capabilities/<slug>",
+  "capabilities": [
+    { "slug": "memory", "skills": ["remember-a-decision", "recall-what-was-decided"] },
+    { "slug": "messaging", "skills": ["message-my-agent"] },
+    { "slug": "tasks", "skills": ["my-tasks", "delegate-a-task"] },
+    { "slug": "missions", "skills": ["missions"] },
+    { "slug": "mandates", "skills": ["mandates"] },
+    { "slug": "profiles", "skills": ["profiles"] },
+    { "slug": "recurring-tasks", "skills": ["recurring-tasks"] },
+    { "slug": "fix-patterns", "skills": ["fix-patterns"] }
+  ]
+}
