@@ -13,20 +13,20 @@ What it gives you:
   - `message-my-agent`: Send a message to my agent in VantagePeers.
   - `remember-a-decision`: Record a decision in VantagePeers so that it is not lost.
   - `recall-what-was-decided`: Find what was decided or recorded in VantagePeers on a subject.
-  - `missions`: Read and manage missions (multi-task initiatives).
-  - `mandates`: Read and handle mandates (spending or authority granted to an agent).
-  - `profiles`: Read an agent's profile, diary and briefing notes.
-  - `recurring-tasks`: List, create, pause, resume and delete recurring tasks.
-  - `fix-patterns`: Search known fixes for a problem, and record a new one.
-- Slash commands, one per capability, each running the matching skill: `/vantage-peers:memory`,
-  `:messaging`, `:tasks`, `:missions`, `:mandates`, `:profiles`, `:recurring-tasks`, `:fix-patterns`.
+  - `missions`: Read and manage missions (multi-task initiatives) in VantagePeers.
+  - `mandates`: Read and handle mandates (a spending or authority grant given to an agent) in VantagePeers.
+  - `profiles`: Read an agent's profile, its diary and its briefing notes in VantagePeers, and update the profile when asked.
+  - `recurring-tasks`: List, create, pause, resume and delete recurring tasks (tasks that repeat on a schedule) in VantagePeers.
+  - `fix-patterns`: Search the team's fix patterns (known problems and the fixes that worked) in VantagePeers, and record a new one when asked.
+- Slash commands, one per capability: type `/vantage-peers:<capability>` followed by what you want
+  (for example `/vantage-peers:memory we keep the Thursday meeting`).
 
 ## ChatGPT
 
 The same skills and the same connector are packaged for ChatGPT beside the Claude files, in
 `plugins/vantage-peers/`: `plugin.json` and `mcp.json` (the Agent Plugins format that
-[OpenAI documents](https://developers.openai.com/plugins/build/plugins)). The skills and slash commands live
-once, in `plugins/vantage-peers/skills/` and `plugins/vantage-peers/commands/`; both manifests read those folders.
+[OpenAI documents](https://developers.openai.com/plugins/build/plugins)). The skills live
+once, in `plugins/vantage-peers/skills/`; both manifests read that folder.
 
 Connect it in ChatGPT, following OpenAI's
 [connection steps](https://developers.openai.com/plugins/deploy/connect-chatgpt):

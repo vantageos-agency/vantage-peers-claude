@@ -29,6 +29,8 @@ Steps:
 5. If nothing matches, say: "I found nothing recorded on this subject." and offer
    to search with other words.
 
+More: https://www.vantagepeers.com/docs/capabilities/memory
+
 Rules:
 
 1. Report only what a tool returned. Never fill a gap with a guess or general
@@ -67,6 +69,8 @@ dit, simplement, ce qui a été décidé ou noté sur un sujet, et quand.
    elle compte.
 5. Si rien ne correspond, dire : « Je n'ai rien trouvé d'enregistré sur ce
    sujet. » et proposer de chercher avec d'autres mots.
+
+Pour en savoir plus : https://www.vantagepeers.com/docs/capabilities/memory
 
 Règles :
 

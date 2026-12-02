@@ -29,6 +29,8 @@ Steps:
    person is recorded under their own account.
 5. Confirm in one sentence that the decision is recorded.
 
+More: https://www.vantagepeers.com/docs/capabilities/memory
+
 Rules:
 
 1. Report only what the tool returned. If the tool did not confirm the memory, it
@@ -64,6 +66,8 @@ collègues et vos agents puissiez la retrouver plus tard.
    « project », et content égal à la formulation validée. Ne pas passer
    createdBy : une personne connectée est enregistrée sous son propre compte.
 5. Confirmer en une phrase que la décision est enregistrée.
+
+Pour en savoir plus : https://www.vantagepeers.com/docs/capabilities/memory
 
 Règles :
 
