@@ -28,6 +28,8 @@ Steps:
    task: its title, its priority, its status, and its due date if it has one.
    Newest first. If there are more than about ten, show ten and offer the rest.
 
+More: https://www.vantagepeers.com/docs/capabilities/tasks
+
 Rules:
 
 1. Report only what a tool returned. Never invent a task, a status or a date.
@@ -62,6 +64,8 @@ retrouve qui vous êtes et qui est votre agent grâce au connecteur VantagePeers
    ouvertes ». Pour chaque tâche : son titre, sa priorité, son statut et son
    échéance si elle en a une. Les plus récentes d'abord. Au-delà d'une dizaine,
    en montrer dix et proposer la suite.
+
+Pour en savoir plus : https://www.vantagepeers.com/docs/capabilities/tasks
 
 Règles :
 

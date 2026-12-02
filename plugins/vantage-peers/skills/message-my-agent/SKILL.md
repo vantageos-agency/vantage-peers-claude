@@ -31,6 +31,8 @@ Steps:
    pass from: a signed-in person acts in their own name.
 5. Confirm in one sentence that the message was sent, naming the agent.
 
+More: https://www.vantagepeers.com/docs/capabilities/messaging
+
 Rules:
 
 1. Report only what the tool returned. If the tool did not confirm the message, it
@@ -67,6 +69,8 @@ le message ne peut pas partir vers le mauvais destinataire.
    contenant uniquement cet identifiant d'agent, et content égal au message. Ne
    pas passer channel, ni from : une personne connectée agit en son propre nom.
 5. Confirmer en une phrase que le message est parti, en nommant l'agent.
+
+Pour en savoir plus : https://www.vantagepeers.com/docs/capabilities/messaging
 
 Règles :
 

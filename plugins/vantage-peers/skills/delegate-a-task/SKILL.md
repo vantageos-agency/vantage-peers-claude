@@ -39,6 +39,8 @@ Steps:
    createdBy: a signed-in person acts in their own name.
 7. Confirm in one sentence with the title the tool returned.
 
+More: https://www.vantagepeers.com/docs/capabilities/tasks
+
 Rules:
 
 1. Report only what the tool returned. If the tool did not confirm the task, it
@@ -84,6 +86,8 @@ reste.
    seulement si une date a été donnée. Ne pas passer createdBy : une personne
    connectée agit en son propre nom.
 7. Confirmer en une phrase, avec le titre renvoyé par l'outil.
+
+Pour en savoir plus : https://www.vantagepeers.com/docs/capabilities/tasks
 
 Règles :
 
